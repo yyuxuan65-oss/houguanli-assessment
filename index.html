@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>首邑·侯官里 — 图纸评估报告</title>
+<style>
+  :root{--bg:#0f1117;--card:#1a1d27;--border:#2a2d37;--green:#4ade80;--yellow:#facc15;--red:#f87171;--text:#e2e8f0;--sub:#94a3b8;--accent:#818cf8}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.7;padding:20px;max-width:720px;margin:0 auto}
+  .header{text-align:center;padding:40px 0 32px}
+  .header h1{font-size:28px;font-weight:700;margin-bottom:8px}
+  .header .meta{color:var(--sub);font-size:14px}
+  .badge{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;margin:4px}
+  .badge-green{background:#064e3b;color:var(--green)}
+  .badge-yellow{background:#4a3700;color:var(--yellow)}
+  .badge-red{background:#4a1111;color:var(--red)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:16px}
+  .card h2{font-size:18px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .card p,.card li{color:var(--sub);font-size:15px}
+  .card ul{padding-left:20px;margin:8px 0}
+  .card li{margin:4px 0}
+  .highlight{color:var(--accent);font-weight:600}
+  .danger{color:var(--red);font-weight:600}
+  .stat-row{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+  .stat{background:var(--bg);border-radius:10px;padding:14px 18px;flex:1;min-width:140px;text-align:center}
+  .stat .num{font-size:24px;font-weight:700;color:var(--text)}
+  .stat .label{font-size:12px;color:var(--sub);margin-top:2px}
+  details{margin-top:16px}
+  summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15px;padding:8px 0;user-select:none}
+  summary:hover{opacity:.8}
+  .detail-section{margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+  .detail-section h3{font-size:16px;margin-bottom:8px}
+  .issue{background:var(--bg);border-radius:8px;padding:14px;margin:8px 0;border-left:3px solid var(--accent)}
+  .issue.red{border-left-color:var(--red)}
+  .issue.green{border-left-color:var(--green)}
+  .issue h4{font-size:14px;margin-bottom:4px}
+  .issue p{font-size:13px;color:var(--sub)}
+  .suggestions{margin-top:20px}
+  .suggestions .item{background:var(--bg);border-radius:8px;padding:16px;margin:8px 0;border-left:3px solid var(--green)}
+  .suggestions .item .num{font-size:12px;color:var(--green);font-weight:700}
+  .suggestions .item h4{font-size:15px;margin:4px 0}
+  .suggestions .item p{font-size:13px;color:var(--sub)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+  th{color:var(--sub);font-weight:600;font-size:12px;text-transform:uppercase}
+  .footer{text-align:center;padding:32px 0;color:var(--sub);font-size:13px}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+  .dot-g{background:var(--green)}.dot-y{background:var(--yellow)}.dot-r{background:var(--red)}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>首邑·侯官里</h1>
+  <p class="meta">图纸评估报告 · 2026年6月24日 · 老K</p>
+</div>
+
+<!-- 项目速览 -->
+<div class="card">
+  <h2>📐 项目概况</h2>
+  <div class="stat-row">
+    <div class="stat"><div class="num">1#楼</div><div class="label">158.8×30.2m · B1+4F</div></div>
+    <div class="stat"><div class="num">2#楼</div><div class="label">56-69.7m · 2-5F</div></div>
+    <div class="stat"><div class="num">8.4m</div><div class="label">标准柱距</div></div>
+    <div class="stat"><div class="num">5,841㎡</div><div class="label">B1商业核心区</div></div>
+  </div>
+</div>
+
+<!-- 三维评级 -->
+<div class="card">
+  <h2>📊 三维评级</h2>
+  <table>
+    <tr><th>维度</th><th>评级</th><th>一句话</th></tr>
+    <tr>
+      <td>动线效率</td>
+      <td><span class="dot dot-g"></span>良好</td>
+      <td>B1双下沉庭院+商业内街激活地下商业，设计方向正确</td>
+    </tr>
+    <tr>
+      <td>铺位切分</td>
+      <td><span class="dot dot-y"></span>待完善</td>
+      <td>无铺位编号和面积表，处于建筑方案阶段，需补招商分割图</td>
+    </tr>
+    <tr>
+      <td>业态落位</td>
+      <td><span class="dot dot-r"></span>需关注</td>
+      <td>全图无餐饮排烟/燃气标注，IDC+酒店混建存在运营冲突</td>
+    </tr>
+  </table>
+
+  <details>
+    <summary>📋 查看详细评估</summary>
+
+    <div class="detail-section">
+      <h3>一、动线效率 🟢 良好</h3>
+      <div class="issue green">
+        <h4>✅ 下沉广场是亮点</h4>
+        <p>B1设两个并列下沉庭院+中央商业内街+扶梯直通1F——激活地下商业价值的正确做法，对标太古里、新天地。</p>
+      </div>
+      <div class="issue">
+        <h4>⚠️ B1→1F 垂直连接</h4>
+        <p>商业内街有扶梯连接1F门厅，两个庭院各设楼梯。但需确认1F地面层是否有醒目的入口导引标识。另外1F标注了大量"办公门厅""前台"，商业铺位偏少——如果1F临街面被办公大堂吃掉，B1再好的下沉广场也缺地面引流。</p>
+      </div>
+      <div class="issue">
+        <h4>⚠️ 主通道宽度</h4>
+        <p>中部商业区横向通道标注6000mm。对于有扶梯的商业区，标准购物中心主通道8-12m。6m通道两侧布铺位后净通行宽度约2-3m，高峰可能拥堵。</p>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h3>二、铺位切分 🟡 待完善</h3>
+      <div class="issue green">
+        <h4>✅ 阶段正常</h4>
+        <p>建筑方案阶段不做铺位分割是行业惯例。B1庭院围合式商业天然形成环形动线，铺位都有展示面。</p>
+      </div>
+      <div class="issue">
+        <h4>⚠️ 下一步必须出的图</h4>
+        <p>铺位分割图、招商面积表、铺位编号方案。当前商业空间177-434㎡/间，偏大——建议分割到60-120㎡/铺。</p>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h3>三、业态落位 🔴 需重点关注</h3>
+      <div class="issue red">
+        <h4>🔴 致命问题：全图无餐饮条件标注</h4>
+        <p>11页图纸没有一页标注了排烟井、燃气管道、隔油池、给排水点位。商业项目30-50%的招商面积是餐饮——没有餐饮条件图，招商无法做业态落位。</p>
+        <p><span class="danger">这是招商刚需，现在就必须催设计院出。</span></p>
+      </div>
+      <div class="issue">
+        <h4>⚠️ 1#楼商业与办公混层</h4>
+        <p>2-3F标注了"商业房间"+"开放办公区"混在一起。商业和办公的空调、消防、卫生间分区完全不同，运营时段也不同（商业10:00-22:00 vs 办公9:00-18:00）。混层后期改造成本巨大。现在就定：2-3F到底是商业还是办公？</p>
+      </div>
+      <div class="issue red">
+        <h4>🔴 2#楼 IDC + 酒店混建</h4>
+        <p>IDC数据中心有24h噪音、散热、电磁干扰、独立安保需求。酒店需要安静、舒适、安全。这两个业态放在同一栋楼里极其不合理——运营阶段会有噪音投诉、散热冲突、安保分区三个矛盾同时爆发。建议要求设计院给出功能分区说明和噪音/散热处理方案。</p>
+      </div>
+    </div>
+
+  </details>
+</div>
+
+<!-- 三条建议 -->
+<div class="card">
+  <h2>🎯 给邹总的三条建议</h2>
+  <div class="suggestions">
+    <div class="item">
+      <div class="num">建议 1</div>
+      <h4>下沉广场是最大资产，保护它</h4>
+      <p>设计方向是对的——用下沉庭院把B1从"地下死角"变成"第二首层"。建议要求设计院补充B1下沉广场的效果图和商业氛围示意，这是招商时最有力的展示物料。</p>
+    </div>
+    <div class="item">
+      <div class="num">建议 2</div>
+      <h4>餐饮条件图是招商刚需，现在就催</h4>
+      <p>没有排烟井位置，餐饮商户没法看铺。要求设计院补充：排烟井位置图、燃气路由图、给排水点位图、隔油池位置。有了这些，B1下沉广场的餐饮铺位价值才能算出来。</p>
+    </div>
+    <div class="item">
+      <div class="num">建议 3</div>
+      <h4>1#楼业态现在就定，2#楼 IDC 和酒店分流</h4>
+      <p>1#楼2-3层：定商业就出铺位分割，定办公就独立大堂和电梯。拖到施工阶段再改=返工费。2#楼：IDC和酒店同楼运营矛盾不可避免，建议从现在开始考虑分楼或分区方案。</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  老K · 商业地产13年 × AI Agent操盘手<br>
+  2026年6月24日 · 福州
+</div>
+
+</body>
+</html>
